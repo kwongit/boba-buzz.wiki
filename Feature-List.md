@@ -12,7 +12,7 @@ Inspired by: [Yelp!](https://www.yelp.com/)
 1. Users should be able to update their review on a business.
 1. Users should be able to delete their review from a business.
 
-# Menu Items (bonus)
+# Menu Items (bonus - coming soon...)
 1. Users should be able to view all menu items for a business.
 1. Users should be able to add menu items to their business.
 1. Users should be able to update menu items on their business.
