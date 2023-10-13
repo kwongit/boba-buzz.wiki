@@ -18,11 +18,11 @@ Inspired by: [Yelp!](https://www.yelp.com/)
 1. Users should be able to update menu items on their business.
 1. Users should be able to delete menu items from their business.
 
-# Search/Filter (bonus)
+# Search/Filter (bonus - coming soon...)
 1. Users should be able to search by name, category, and or price.
 1. Users should be able to view the results of their search.
 
-# Images (bonus)
+# Images (bonus - coming soon...)
 1. Users should be able to view all images on an associated business.
 1. Users should be able to add an image to either their business or a business they have visited.
 1. Users should be able to remove their images from a business.
