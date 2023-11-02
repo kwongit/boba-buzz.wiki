@@ -1,22 +1,22 @@
 [Wireframes](https://app.diagrams.net/)
 
 # Landing page
-![Screenshot 2023-10-02 at 3 42 12 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/684ed2ee-5e6b-402c-9c9d-d437a0636528)
+![wire_landing](https://github.com/kwongit/boba-buzz/assets/26725594/8d1e8818-df88-4705-b501-b0b1fd4c375a)
 
 # Business details page
-![Screenshot 2023-10-02 at 3 42 25 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/ae86b74b-aca6-4664-8083-a4eee8f9c8d3)
+![wire_business_details](https://github.com/kwongit/boba-buzz/assets/26725594/ecc4d3e2-8893-40b2-988b-1b59c6a1ca74)
 
 # Create business page
-![Screenshot 2023-10-02 at 3 42 32 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/387fc4be-2ac1-4283-9123-7ce07d824785)
+![wire_create_business](https://github.com/kwongit/boba-buzz/assets/26725594/6ea31a74-6a0d-4db3-9ac5-3648ba3fdd0d)
 
 # Update business page
-![Screenshot 2023-10-02 at 3 42 37 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/41e4fd41-e134-4137-892e-205c92436c71)
+![wire_update_business](https://github.com/kwongit/boba-buzz/assets/26725594/5a1890b3-2331-481b-b1aa-13016b31f666)
 
 # Manage business page
-![Screenshot 2023-10-02 at 3 42 43 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/d999a9d5-c5d6-4616-8d98-4e88b6fc0a4a)
+![wire_manage_business](https://github.com/kwongit/boba-buzz/assets/26725594/5087c647-84d8-46f8-ae12-ec271de525fa)
 
 # Create review modal
-![Screenshot 2023-10-02 at 3 42 53 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/f3473343-89ad-46fc-a21e-d676087eb1b2)
+![wire_create_review](https://github.com/kwongit/boba-buzz/assets/26725594/3feeff6c-5269-4cfe-80c1-5592b463678f)
 
 # Update review modal
-![Screenshot 2023-10-02 at 3 43 00 PM](https://github.com/kwongit/BobaBuzz/assets/26725594/0138dc57-cf3d-4563-9b03-365cbb2d730e)
+![wire_update_review](https://github.com/kwongit/boba-buzz/assets/26725594/956713b9-01a0-453f-92fd-8a6d24cb137b)
