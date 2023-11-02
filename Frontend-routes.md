@@ -1,1 +1,1 @@
-![frontend-routes](https://github.com/kwongit/boba-buzz/assets/26725594/b3bfae74-0fa5-4caf-900e-3078c8507b39)
+![frontend-routes](https://github.com/kwongit/boba-buzz/assets/26725594/5c556f89-d2d9-4ad4-b6e5-40555efd6f72)
