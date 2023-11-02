@@ -55,6 +55,18 @@ https://boba-buzz.onrender.com/api/docs
     ],
     "\n    Route to create a new review by businessId\n    "
   ],
+  "/api/businesses/<int:businessId>/createFeaturedItem": [
+    [
+      "POST"
+    ],
+    "\n  Route to create a featured item\n  "
+  ],
+  "/api/businesses/<int:businessId>/featuredItems": [
+    [
+      "GET"
+    ],
+    "\n  Gets all featured items for a specific business\n  "
+  ],
   "/api/businesses/<int:businessId>/reviews": [
     [
       "GET"
@@ -78,6 +90,24 @@ https://boba-buzz.onrender.com/api/docs
       "GET"
     ],
     "\n    Returns all API routes and their doc strings\n    "
+  ],
+  "/api/featuredItems/<int:featuredItemId>": [
+    [
+      "DELETE"
+    ],
+    "\n  Route to delete a featured item and associated S3 files\n  "
+  ],
+  "/api/featuredItems/<int:featuredItemId>/edit": [
+    [
+      "PUT"
+    ],
+    "\n  Route to update a featured item\n  "
+  ],
+  "/api/get_api_key": [
+    [
+      "GET"
+    ],
+    "\n    Route to serve the API key to the frontend\n    "
   ],
   "/api/reviews/<int:reviewId>": [
     [
