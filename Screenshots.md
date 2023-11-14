@@ -1,11 +1,14 @@
 ## Landing Page
-![landing](https://github.com/kwongit/boba-buzz/assets/26725594/9b3d97ec-f3cb-4c96-981b-afa82c3d4fce)
+![landing](https://github.com/kwongit/boba-buzz/assets/26725594/5543bfc5-1bf6-464e-8e46-2c79d8b426a1)
 
 ## Sign Up Modal
 ![signup](https://github.com/kwongit/boba-buzz/assets/26725594/ff8d1bdd-429a-43b9-8d58-96b1fe867aba)
 
 ## Login Modal
 ![login](https://github.com/kwongit/boba-buzz/assets/26725594/cea3ec5e-2748-4089-ad14-fbb14eb78f87)
+
+## Search Bar
+![search](https://github.com/kwongit/boba-buzz/assets/26725594/30b3b6ec-ecf9-4562-9ad3-59dd756ef398)
 
 ## Boba Shop Details Page
 ![shop-details](https://github.com/kwongit/boba-buzz/assets/26725594/a1682df7-c097-430b-8861-f01a83b259be)
